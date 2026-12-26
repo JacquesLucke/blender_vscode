@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Fixed
+
+* Detect Blender in Steam libraries on Windows, including libraries on other drives.
+
 ## [0.0.31] - 2026-04-05
 
 ### Fixed
